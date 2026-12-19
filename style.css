@@ -355,3 +355,8 @@ body.legal.brain-fiesta.legal-add .lang{border:0;background:transparent;color:#1
 @keyframes legalHeaderIn{from{opacity:.75;transform:translateY(-5px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:760px){body.legal.brain-fiesta header{position:sticky;display:block;padding:10px 14px 9px;text-align:center}body.legal.brain-fiesta header .brand{justify-content:center}body.legal.brain-fiesta header .brand img{width:125px;max-height:42px}body.legal.brain-fiesta header nav{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-inline:contain;padding:4px 0 2px;scrollbar-width:thin}body.legal.brain-fiesta header nav a{flex:none;min-height:35px;padding-inline:10px;font-size:.72rem}body.legal.brain-fiesta main{width:calc(100% - 28px);margin:26px auto 48px}body.legal.brain-fiesta main .card{padding:23px 20px;border-radius:18px}body.legal.brain-fiesta main table{display:block;overflow-x:auto}body.legal.brain-fiesta footer{padding:27px 17px}html[dir="rtl"] body.legal.brain-fiesta.legal-redirect{direction:rtl}}
 @media(prefers-reduced-motion:reduce){body.legal.brain-fiesta,body.legal.brain-fiesta *{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+body.brain-fiesta .bf-store-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:22px}
+body.brain-fiesta .bf-store-actions .bf-store-button{margin-top:0}
+body.brain-fiesta .bf-store-actions .bf-store-soon{background:#e3f2eb;border:2px solid #a8d2c9;color:#205b5f;box-shadow:none;cursor:default;font:inherit;font-weight:700}
+body.brain-fiesta .bf-store-actions .bf-store-soon:hover{transform:none;background:#e3f2eb;box-shadow:none}
