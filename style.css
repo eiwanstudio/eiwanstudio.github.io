@@ -360,3 +360,16 @@ body.brain-fiesta .bf-store-actions{display:flex;flex-wrap:wrap;align-items:cent
 body.brain-fiesta .bf-store-actions .bf-store-button{margin-top:0}
 body.brain-fiesta .bf-store-actions .bf-store-soon{background:#e3f2eb;border:2px solid #a8d2c9;color:#205b5f;box-shadow:none;cursor:default;font:inherit;font-weight:700}
 body.brain-fiesta .bf-store-actions .bf-store-soon:hover{transform:none;background:#e3f2eb;box-shadow:none}
+
+/* Mobile hero layout for both reading directions */
+@media(max-width:760px){
+ html[dir] body.brain-fiesta .bf-hero{min-height:0;padding:105px 18px 90px;align-items:center}
+ html[dir] body.brain-fiesta .bf-hero-panel{width:min(100%,540px);margin:0 auto;box-sizing:border-box}
+ html[dir] body.brain-fiesta .bf-hero-art{position:relative;left:auto;right:auto;top:auto;bottom:auto;transform:none;width:min(78vw,360px);margin:24px auto 0;flex:none}
+ html[dir] body.brain-fiesta .bf-store-actions{justify-content:flex-start;align-items:stretch}
+ html[dir] body.brain-fiesta .bf-store-actions .bf-store-button{max-width:100%;box-sizing:border-box;justify-content:center}
+}
+@media(max-width:480px){
+ html[dir] body.brain-fiesta .bf-store-actions{flex-direction:column}
+ html[dir] body.brain-fiesta .bf-store-actions .bf-store-button{width:100%;margin:0}
+}
