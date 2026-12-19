@@ -28,3 +28,18 @@ body.home .contact-main{max-width:none;margin:0;padding:clamp(120px,13vw,170px) 
 body.home .contact-email-button{color:#fff}
 body.home .contact-email-button:hover{background:#34265f}
 body.home .contact-address{color:#48377e}
+
+/* Bilingual contact page */
+.contact-page .contact-brand [lang=ar],.contact-page .contact-intro [lang=ar],.contact-page .contact-email [lang=ar],.contact-page .tile-ar{font-family:'Readex Pro',system-ui,sans-serif;unicode-bidi:isolate}
+.contact-page .contact-panel h1 [lang=ar]{font-family:'Lalezar','Readex Pro',sans-serif;font-weight:400}
+.contact-page .contact-divider{font-size:.65em;color:#b48228;vertical-align:middle}
+.contact-page .contact-intro{line-height:1.6}
+.contact-page .tile-ar{display:block;font-size:.9rem;font-weight:600;margin-top:3px}
+.contact-page .contact-tile{min-height:160px}
+.contact-page .home-nav nav a span{font-size:.75rem;margin-inline-start:6px}
+.contact-page .contact-email-button{flex-wrap:wrap;justify-content:center}
+@media(max-width:700px){
+ .contact-page .home-nav nav a span{display:none}
+ .contact-page .contact-panel h1{font-size:clamp(1.9rem,6.5vw,3rem)}
+ .contact-page .contact-tile{min-height:120px}
+}
