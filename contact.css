@@ -1,0 +1,30 @@
+.contact-page{background:#faf7ef;color:#252044;min-height:100vh}
+.contact-main{position:relative;overflow:hidden;padding:clamp(38px,6vw,88px) 20px 70px;background:radial-gradient(ellipse at 0 0,#dce7f5 0,transparent 27%),radial-gradient(ellipse at 100% 15%,#d7efe5 0,transparent 23%),radial-gradient(ellipse at 100% 100%,#fce9aa 0,transparent 24%),#faf7ef}
+.contact-panel{position:relative;max-width:780px;margin:auto;text-align:center}
+.contact-mark{display:block;width:84px;height:84px;object-fit:contain;margin:0 auto 12px;border-radius:20px}
+.contact-brand{font:600 1.35rem 'Fredoka','Readex Pro',sans-serif;color:#42377b;margin:0 0 28px}
+.contact-panel h1{font:600 clamp(2.5rem,6vw,4.5rem) 'Fredoka','Readex Pro',sans-serif;line-height:1.15;color:#262044;margin:0;display:inline-block;background:linear-gradient(transparent 72%,#f5ca55 72%,#f5ca55 93%,transparent 93%)}
+.contact-intro{font:600 clamp(1.15rem,3vw,1.7rem) 'Fredoka','Readex Pro',sans-serif;color:#6349a1;margin:14px 0 34px}
+.contact-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;max-width:650px;margin:auto}
+.contact-tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:13px;min-height:145px;padding:20px 8px;border:2px solid #dcd5ef;border-radius:24px;background:#fffdfd;color:#282245;text-decoration:none;font:600 1.15rem 'Fredoka','Readex Pro',sans-serif;box-shadow:0 6px 0 #e6dfed,0 12px 20px #30234a12;transition:transform .18s,box-shadow .18s}
+.contact-tile:hover,.contact-tile:focus-visible{transform:translateY(-4px);box-shadow:0 9px 0 #d9cfea,0 15px 25px #30234a20}
+.contact-icon svg{width:42px;height:42px;display:block;fill:currentColor}
+.contact-tile[href*="youtube"] .contact-icon{color:#e74752}
+.contact-tile[href*="facebook"] .contact-icon{color:#2375db}
+.contact-tile[href*="reddit"] .contact-icon{color:#ee4b1b}
+.contact-tile[href*="eiwanstudio.github"] .contact-icon{color:#654bb3}
+.contact-tile[href*="eiwanstudio.github"] svg{fill:none}
+.contact-handle{font:600 1.15rem 'Fredoka',sans-serif;margin:28px 0;color:#42377b}
+.contact-email{max-width:650px;margin:auto;padding:21px;border:2px dashed #d6a938;border-radius:32px;background:#fffdf8;box-shadow:0 8px 20px #30234a12}
+.contact-email p{margin:0 0 10px;color:#51457b}
+.contact-email-button{display:inline-flex;align-items:center;gap:10px;padding:12px 24px;border-radius:30px;background:#45367e;color:white;text-decoration:none;font-weight:600}
+.contact-address{display:block;margin-top:12px;color:#48377e;text-decoration:underline;overflow-wrap:anywhere}
+html[dir=rtl] .contact-panel h1{font-family:'Lalezar','Readex Pro',sans-serif;font-weight:400}
+html[dir=rtl] .contact-brand,html[dir=rtl] .contact-intro,html[dir=rtl] .contact-tile{font-family:'Readex Pro',sans-serif}
+@media(max-width:520px){.contact-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.contact-tile{min-height:110px;border-radius:18px}.contact-icon svg{width:34px;height:34px}}
+@media(prefers-reduced-motion:reduce){.contact-tile{transition:none}}
+
+body.home .contact-main{max-width:none;margin:0;padding:clamp(120px,13vw,170px) 20px 70px}
+body.home .contact-email-button{color:#fff}
+body.home .contact-email-button:hover{background:#34265f}
+body.home .contact-address{color:#48377e}
