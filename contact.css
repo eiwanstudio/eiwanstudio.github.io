@@ -43,3 +43,23 @@ body.home .contact-address{color:#48377e}
  .contact-page .contact-panel h1{font-size:clamp(1.9rem,6.5vw,3rem)}
  .contact-page .contact-tile{min-height:120px}
 }
+
+/* Keep the bilingual title and its highlight on one line. */
+body.home.contact-page .contact-panel h1{
+ display:inline-block;position:relative;isolation:isolate;white-space:nowrap;
+ font-size:clamp(1.3rem,5.4vw,3.5rem);line-height:1.55;background:none;
+}
+body.home.contact-page .contact-panel h1::before{
+ content:"";position:absolute;z-index:-1;inset-inline:0;bottom:.2em;
+ height:.22em;background:#f5ca55;border-radius:.12em;
+}
+body.home.contact-page .contact-panel h1 [lang=ar]{display:inline-block;white-space:nowrap}
+body.home.contact-page .home-nav nav a.contact-home-link{
+ display:inline-flex;align-items:center;gap:7px;white-space:nowrap;
+}
+body.home.contact-page .home-nav nav a.contact-home-link span{display:inline;font-size:inherit;margin:0}
+@media(max-width:520px){
+ body.home.contact-page .home-nav{width:calc(100% - 24px);top:12px;padding:9px 12px}
+ body.home.contact-page .home-nav .brand img{width:112px;height:auto}
+ body.home.contact-page .home-nav nav a.contact-home-link{min-height:36px;padding:0 8px;font-size:.75rem;gap:4px}
+}
